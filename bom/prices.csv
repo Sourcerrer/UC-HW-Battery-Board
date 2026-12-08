@@ -1,1 +1,11 @@
 MPN,Manufacturer,Price_INR_100,Source,Date,Notes
+BQ25185DLHR,Texas Instruments,108,LCSC C19725033 snapshot USD 1.23 at 100 (another snapshot USD 1.61 = INR 141),2026-12-05,UNVERIFIED; at 88 INR per USD
+BH-18650-A5BJ001-2D,MYOUNG,45,"LCSC C19184083, USD 0.4787 at 90+ (R23 N8)",2026-11-20,UNVERIFIED
+TSW-104-07-G-D,Samtec,68.2,"LCSC C3333874, USD 0.7257 at 100 (R23)",2026-11-20,UNVERIFIED
+DW01A,Fortune Semiconductor,3,ESTIMATE,2026-12-05,not quoted
+FS8205A,Fortune Semiconductor,5,ESTIMATE,2026-12-05,not quoted
+NCP18XH103F03RB,Murata,2,ESTIMATE,2026-12-05,not quoted
+"(resistors and capacitors, items 7-13)",,4,ESTIMATE,2026-12-05,8 parts
+"(standoff + screw set x 4, item 14)",,16,ESTIMATE,2026-12-05,not quoted
+"(cable tie + foam pad, item 15)",,4,R23 3.3,2026-11-20,ESTIMATE
+"(PCB, item 16)",,12,ESTIMATE,2026-12-05,"2 layers, about 85 x 32 mm"
